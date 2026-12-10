@@ -51,4 +51,4 @@ cleaned AS(
     FROM parsed
 )
 SELECT *
-FROM cleaned;
+FROM cleaned
